@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حل ماتریسی خرپا و قاب دوبعدی</title>
+<meta name="claude:search" content="Persian educational solver for 2D trusses and 2D frames by the matrix stiffness method. A step-by-step form collects nodes, members, supports, loads and the solution method, then prints a full worked solution with matrices, like a university exam answer. Also called a structural analysis or direct stiffness method calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="app no-print">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 33 L20 7 L35 33 Z M12.5 20 L27.5 20 M20 7 L20 33" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><circle cx="5" cy="33" r="3"/><circle cx="35" cy="33" r="3"/><circle cx="20" cy="7" r="3"/></svg>
+    <div><div class="t1">حل ماتریسی خرپا و قاب دوبعدی</div>
+    <div class="t2">مطابق روش جزوه «تحلیل سازه‌ها ۲» — سعید شجاعی، علیرضا قربی</div></div>
+  </div>
+  <div class="tools">
+    <select id="exampleSel" title="مثال‌های حل‌شده جزوه"><option value="">مثال‌های حل‌شده جزوه…</option></select>
+    <button id="btnNew" type="button">مسئله جدید</button>
+    <button id="btnSave" type="button">ذخیره پروژه</button>
+    <label class="filebtn">بازکردن پروژه<input id="fileLoad" type="file" accept=".msa,.json" hidden></label>
+  </div>
+</header>
+<nav id="steps" class="no-print"></nav>
+<main><section id="stage"></section></main>
+<script src="js/core/rational.js"></script>
+<script src="js/core/sym.js"></script>
+<script src="js/core/field.js"></script>
+<script src="js/core/expr.js"></script>
+<script src="js/core/matrix.js"></script>
+<script src="js/engine/formulas.js"></script>
+<script src="js/engine/model.js"></script>
+<script src="js/engine/loads.js"></script>
+<script src="js/engine/members.js"></script>
+<script src="js/engine/solvers.js"></script>
+<script src="js/engine/supports.js"></script>
+<script src="js/engine/solve.js"></script>
+<script src="js/engine/shear.js"></script>
+<script src="js/report/format.js"></script>
+<script src="js/report/drawing.js"></script>
+<script src="js/report/solverreport.js"></script>
+<script src="js/report/render.js"></script>
+<script src="js/ui/examples.js"></script>
+<script src="js/ui/editor.js"></script>
+<script src="js/ui/wizard.js"></script>
+</body>
+</html>
